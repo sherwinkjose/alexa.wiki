@@ -1,4 +1,4 @@
-# Hack Day Alexa 
+# Hack Day: Make Alexa the New Jake
 
 
 ## AWS Account
