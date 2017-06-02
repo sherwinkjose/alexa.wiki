@@ -1,4 +1,4 @@
-# Hack Day: Make Alexa the New Jake
+# Hack Day: Alexa, The Voice of StateFarm
 
 
 ## AWS Account
