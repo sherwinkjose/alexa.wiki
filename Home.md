@@ -16,3 +16,5 @@ https://developer.amazon.com/public/solutions
 ## Tutorials
 * Quick 10 min tutorial on how to make a simple fact checking skill
 https://www.youtube.com/watch?v=kxdmkz9JWQA
+
+### Add yourself to the team on the right side if you're interested
